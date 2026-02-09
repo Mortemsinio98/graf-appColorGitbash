@@ -27,7 +27,7 @@ body {
 input[type="number"] {
     border-radius: 10px;
 }
-
+/* nueva linea para el commit*/ 
 /* Color picker */
 input[type="color"] {
     width: 70px;

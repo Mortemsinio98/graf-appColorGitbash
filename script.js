@@ -48,7 +48,9 @@ function updateFromSliders() {
     greenInput.value = green.value;
     blueInput.value = blue.value;
     updateColor();
+
 }
+
 
 function updateFromInputs() {
     red.value = clamp(redInput.value);
